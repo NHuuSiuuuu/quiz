@@ -1,0 +1,31 @@
+.layout-default {
+    &__header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px 20px;
+        background-color: rgb(17, 197, 241);
+
+    }
+    &__main {
+        padding: 20px;
+    }
+
+
+
+
+
+
+
+    &__footer {
+        background-color: rgb(17, 197, 241);
+        text-align: center;
+        padding: 10px 20px;
+            position: fixed;
+    width: 100%;
+    bottom: 0;
+    }
+}
+a{
+    text-decoration: none;
+}

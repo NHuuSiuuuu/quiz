@@ -1,0 +1,481 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "fullName": "Nguyen Van A",
+      "email": "nguyen@gmail.com",
+      "password": "123456"
+    },
+    {
+      "fullName": "ca",
+      "email": "ca",
+      "password": "ca",
+      "id": 2
+    }
+  ],
+  "topics": [
+    {
+      "id": 1,
+      "name": "HTML"
+    },
+    {
+      "id": 2,
+      "name": "CSS"
+    },
+    {
+      "id": 3,
+      "name": "JavaScript"
+    },
+    {
+      "id": 4,
+      "name": "React"
+    },
+    {
+      "id": 5,
+      "name": "Node.js"
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "topicId": 1,
+      "question": "HTML là viết tắt của?",
+      "answers": [
+        "A. Hyper Text Markup Language",
+        "B. Home Tool Markup Language",
+        "C. Hyperlinks and Text Markup Language"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 2,
+      "topicId": 1,
+      "question": "Thẻ <a> dùng để?",
+      "answers": [
+        "Tạo liên kết",
+        "Tạo đoạn văn",
+        "Chèn hình ảnh"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 3,
+      "topicId": 1,
+      "question": "Thẻ <img> dùng để?",
+      "answers": [
+        "Chèn ảnh",
+        "Chèn video",
+        "Tạo liên kết"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 4,
+      "topicId": 1,
+      "question": "Thuộc tính nào trong thẻ <img> để hiển thị văn bản thay thế?",
+      "answers": [
+        "alt",
+        "src",
+        "title"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 5,
+      "topicId": 1,
+      "question": "Thẻ <br> dùng để?",
+      "answers": [
+        "Xuống dòng",
+        "In đậm",
+        "In nghiêng"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 6,
+      "topicId": 1,
+      "question": "Thẻ nào để tạo bảng?",
+      "answers": [
+        "<table>",
+        "<tr>",
+        "<td>"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 7,
+      "topicId": 1,
+      "question": "Thẻ <ul> dùng để?",
+      "answers": [
+        "Danh sách không thứ tự",
+        "Danh sách có thứ tự",
+        "Danh sách mô tả"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 8,
+      "topicId": 1,
+      "question": "Thẻ <ol> dùng để?",
+      "answers": [
+        "Danh sách có thứ tự",
+        "Danh sách không thứ tự",
+        "Định nghĩa danh sách"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 9,
+      "topicId": 1,
+      "question": "Thẻ <form> dùng để?",
+      "answers": [
+        "Tạo biểu mẫu nhập liệu",
+        "Tạo bảng",
+        "Tạo ảnh"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 10,
+      "topicId": 1,
+      "question": "Thuộc tính nào của thẻ <form> chỉ định nơi dữ liệu gửi tới?",
+      "answers": [
+        "action",
+        "method",
+        "target"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 11,
+      "topicId": 1,
+      "question": "Thẻ <input type='text'> dùng để?",
+      "answers": [
+        "Nhập văn bản",
+        "Nhập mật khẩu",
+        "Chọn radio"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 12,
+      "topicId": 1,
+      "question": "Thẻ nào để tạo tiêu đề lớn nhất?",
+      "answers": [
+        "<h1>",
+        "<h6>",
+        "<title>"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 13,
+      "topicId": 1,
+      "question": "Thẻ <meta charset='UTF-8'> dùng để?",
+      "answers": [
+        "Khai báo bộ mã ký tự",
+        "Định nghĩa tiêu đề",
+        "Định nghĩa liên kết"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 14,
+      "topicId": 1,
+      "question": "Thẻ nào để chèn video?",
+      "answers": [
+        "<video>",
+        "<img>",
+        "<iframe>"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 15,
+      "topicId": 1,
+      "question": "Thẻ <strong> có tác dụng gì?",
+      "answers": [
+        "In đậm",
+        "In nghiêng",
+        "Gạch chân"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 16,
+      "topicId": 1,
+      "question": "Thẻ <em> có tác dụng gì?",
+      "answers": [
+        "In nghiêng",
+        "In đậm",
+        "Tô màu"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 17,
+      "topicId": 1,
+      "question": "Thẻ nào để nhúng tài liệu khác?",
+      "answers": [
+        "<iframe>",
+        "<embed>",
+        "<object>"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 18,
+      "topicId": 1,
+      "question": "Thẻ <title> xuất hiện ở đâu?",
+      "answers": [
+        "Thanh tiêu đề trình duyệt",
+        "Trong body",
+        "Dưới footer"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 19,
+      "topicId": 1,
+      "question": "Thẻ <link> chủ yếu dùng để?",
+      "answers": [
+        "Liên kết CSS",
+        "Liên kết JavaScript",
+        "Liên kết ảnh"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 20,
+      "topicId": 1,
+      "question": "Thẻ <script> dùng để?",
+      "answers": [
+        "Nhúng JavaScript",
+        "Nhúng CSS",
+        "Nhúng ảnh"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 21,
+      "topicId": 2,
+      "question": "CSS là viết tắt của?",
+      "answers": [
+        "Cascading Style Sheets",
+        "Computer Style Sheets",
+        "Colorful Style Sheets"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 22,
+      "topicId": 2,
+      "question": "Thuộc tính nào để đổi màu chữ?",
+      "answers": [
+        "color",
+        "text-color",
+        "font-color"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 23,
+      "topicId": 2,
+      "question": "Thuộc tính nào để đổi màu nền?",
+      "answers": [
+        "background-color",
+        "color",
+        "bgcolor"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 24,
+      "topicId": 2,
+      "question": "Thuộc tính nào để đổi cỡ chữ?",
+      "answers": [
+        "font-size",
+        "text-size",
+        "size"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 25,
+      "topicId": 2,
+      "question": "CSS inline được khai báo ở đâu?",
+      "answers": [
+        "Trong thuộc tính style",
+        "Trong file .css",
+        "Trong thẻ <style>"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 26,
+      "topicId": 2,
+      "question": "Đơn vị px dùng để làm gì?",
+      "answers": [
+        "Pixel",
+        "Phần trăm",
+        "Điểm ảnh tỷ lệ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 27,
+      "topicId": 2,
+      "question": "CSS external được lưu trong file nào?",
+      "answers": [
+        "File .css",
+        "File .html",
+        "File .js"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 28,
+      "topicId": 2,
+      "question": "Thuộc tính font-weight dùng để?",
+      "answers": [
+        "Độ đậm chữ",
+        "Độ nghiêng chữ",
+        "Màu chữ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 29,
+      "topicId": 2,
+      "question": "CSS selector .class chọn gì?",
+      "answers": [
+        "Theo class",
+        "Theo id",
+        "Theo thẻ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 30,
+      "topicId": 2,
+      "question": "CSS selector #id chọn gì?",
+      "answers": [
+        "Theo id",
+        "Theo class",
+        "Theo tag"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 31,
+      "topicId": 2,
+      "question": "Thuộc tính text-align dùng để?",
+      "answers": [
+        "Căn chỉnh văn bản",
+        "Màu chữ",
+        "Khoảng cách chữ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 32,
+      "topicId": 2,
+      "question": "Thuộc tính line-height để?",
+      "answers": [
+        "Chiều cao dòng",
+        "Độ rộng chữ",
+        "Khoảng cách ký tự"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 33,
+      "topicId": 2,
+      "question": "CSS margin để?",
+      "answers": [
+        "Khoảng cách ngoài",
+        "Khoảng cách trong",
+        "Độ dày viền"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 34,
+      "topicId": 2,
+      "question": "CSS padding để?",
+      "answers": [
+        "Khoảng cách trong",
+        "Khoảng cách ngoài",
+        "Độ dày viền"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 35,
+      "topicId": 2,
+      "question": "CSS border để?",
+      "answers": [
+        "Tạo viền",
+        "Tạo bóng",
+        "Tạo nền"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 36,
+      "topicId": 2,
+      "question": "Thuộc tính display: flex để?",
+      "answers": [
+        "Bố cục linh hoạt",
+        "Ẩn phần tử",
+        "Chồng phần tử"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 37,
+      "topicId": 2,
+      "question": "Thuộc tính position: absolute để?",
+      "answers": [
+        "Định vị tuyệt đối",
+        "Định vị tương đối",
+        "Cố định"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 38,
+      "topicId": 2,
+      "question": "Thuộc tính position: relative để?",
+      "answers": [
+        "Định vị tương đối",
+        "Định vị tuyệt đối",
+        "Cố định"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 39,
+      "topicId": 2,
+      "question": "Thuộc tính z-index dùng để?",
+      "answers": [
+        "Xác định thứ tự chồng lớp",
+        "Đổi màu chữ",
+        "Tạo bóng chữ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 40,
+      "topicId": 2,
+      "question": "Thuộc tính overflow: hidden dùng để?",
+      "answers": [
+        "Ẩn nội dung tràn",
+        "Hiển thị thanh cuộn",
+        "Làm mờ nền"
+      ],
+      "correctAnswer": 0
+    }
+  ],
+  "answers": []
+}
